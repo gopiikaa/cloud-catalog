@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Cloud Service Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 750px;
+            margin: 80px auto;
+            padding: 35px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #17365d;
+        }
+
+        .student {
+            background-color: #e8f0fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        button {
+            background-color: #1769aa;
+            color: white;
+            border: none;
+            padding: 13px 22px;
+            margin: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #104b7a;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Enterprise Cloud Service Catalog</h1>
+
+        <p>
+            Welcome to the Enterprise Cloud Service Catalog.
+            Explore cloud services and check the system status.
+        </p>
+
+        <div class="student">
+            <h3>Student Details</h3>
+            <p><strong>Name:</strong> Gopika P</p>
+            <p><strong>Roll Number:</strong> 2648025</p>
+        </div>
+
+        <h3>Explore Cloud Services</h3>
+
+        <button onclick="window.location.href='/api/services'">
+            View Cloud Services
+        </button>
+
+        <button onclick="window.location.href='/api/status'">
+            Check System Status
+        </button>
+
+    </div>
+</body>
+</html>
