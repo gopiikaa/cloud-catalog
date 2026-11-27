@@ -50,7 +50,12 @@ app.get('/api/status', (req, res) => {
     });
 });
 
-// Start the server
-app.listen(PORT, () => {
-    console.log(`Cloud Catalog server running on port ${PORT}`);
-});
+// Start the server locally
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Cloud Catalog server running on port ${PORT}`);
+    });
+}
+
+// Export the Express application for Vercel
+module.exports = app;
